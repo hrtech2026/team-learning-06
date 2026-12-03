@@ -3,7 +3,7 @@
 **Трек** — Обучение  
 **Группа** — 26.М01-нето-пу  
 **Репозиторий** — [team-learning-06](https://github.com/hrtech2026/team-learning-06)  
-**Текущий этап** — `01_Идея`
+**Текущий этап** — `04_Формализация_ТЗ`
 
 ## Концепт
 
@@ -21,11 +21,11 @@
 
 | Документ | Этап | Ответственный | Состояние |
 |---|---|---|---|
-| [`docs/01_problem.md`](docs/01_problem.md) | Проблематизация | Аналитик | в работе |
-| [`docs/02_asis_analysis.md`](docs/02_asis_analysis.md) | AS-IS | Аналитик | в работе |
-| [`docs/03_tobe_architecture.md`](docs/03_tobe_architecture.md) | TO-BE и HITL | Архитектор | в работе |
-| `docs/04_requirements.md` | Требования | Архитектор | не начато |
-| `docs/05_glossary.md` | вспомогательное | любой | не начато |
+| [`docs/01_problem.md`](docs/01_problem.md) | Проблематизация | Аналитик | Заполнен |
+| [`docs/02_asis_analysis.md`](docs/02_asis_analysis.md) | AS-IS | Аналитик | Заполнен |
+| [`docs/03_tobe_architecture.md`](docs/03_tobe_architecture.md) | TO-BE и HITL | Архитектор | Заполнен |
+| [`docs/04_requirements.md`](docs/04_requirements.md) | Требования | Архитектор | Заполнен |
+| [`docs/05_glossary.md`](docs/05_glossary.md) | вспомогательное | любой | Заполнен |
 
 ## Как работаем
 
@@ -36,7 +36,7 @@
 ```text
 1. Все документы в ветке main
 2. Проверка validate-docs.yml зелёная
-3. data/meta.yml актуален: состав, роли, этап
-4. Карточка на доске переведена в нужную колонку
+3. data/meta.yml актуален: состав и роли; этап выставляет пульт
+4. Доску ведёт пульт автоматически: вручную карточку переводить не нужно
 5. В комментарии к Pull Request есть тег: "Сдаю этап N"
 ```
