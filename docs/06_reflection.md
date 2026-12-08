@@ -16,7 +16,7 @@ authors:
 | Входящий кросс-аудит | [Команда 5 → команда 6, issue #9](https://github.com/hrtech2026/team-learning-06/issues/9) |
 | Наша рецензия | [Команда 6 → команда 5, issue #8](https://github.com/hrtech2026/team-other-03/issues/8) |
 | Команда, которую проверяли | [Trust Pulse](https://github.com/hrtech2026/team-other-03) |
-| Pull Request с правками | Будет связан с issue #9 после согласования правок |
+| Pull Request с правками | [PR #10](https://github.com/hrtech2026/team-learning-06/pull/10) |
 
 ## Реестр замечаний
 
